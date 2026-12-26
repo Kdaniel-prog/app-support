@@ -4,6 +4,8 @@
 
 **The app suggested the wrong food for a photo.** Tap "Something else" and search for it. Once you log the meal, the app remembers that plate.
 
+**The calories from a photo are off.** They are a rough guess from the area each food covers; big meals usually come out too low, and oil, butter and sugar cannot be seen. Take the photo from above with the rim of the plate on the circle, set the size of your plate on the photo, and correct the grams. The app learns from your corrections.
+
 **A barcode is not found.** The app uses Open Food Facts, which volunteers fill. Photograph the nutrition table or type the numbers once; the next scan of that package finds your entry.
 
 **The numbers of a package are wrong.** Compare them with the package. You can add your own version under "New food from a package". Mistakes in Open Food Facts can be corrected by anyone on its website.
