@@ -1,0 +1,35 @@
+# Usual Plate: help
+
+**Log with one sentence.** Tap "Say or type" and write or say the foods and how much: "200 g rice, chicken and a small apple". Check the list, then log it. If a food says "Nearest to", tap the grams to see other foods.
+
+**The app suggested the wrong food for a photo.** Tap "Something else" and search for it. Once you log the meal, the app remembers that plate.
+
+**A barcode is not found.** The app uses Open Food Facts, which volunteers fill. Photograph the nutrition table or type the numbers once; the next scan of that package finds your entry.
+
+**The numbers of a package are wrong.** Compare them with the package. You can add your own version under "New food from a package". Mistakes in Open Food Facts can be corrected by anyone on its website.
+
+**A food is missing.** Try a simpler word ("rice", not a brand), or use "Calories only".
+
+**The number looks wrong.** Every value is an estimate; an open meal shows the likely range. Weighing the food once (tap the grams, "Type the weight") makes it much closer.
+
+**Where does my daily number come from?** From your age, height, weight, movement, goal and pace. Settings, "How the numbers are made" shows every formula with its source. The number stops at safe limits, so a fast pace may change nothing more.
+
+**The weekly check does not appear.** It is under Trends. It needs 10 fully logged days and 5 weights within three weeks, and it rests when you set your own calorie goal or add movement from Apple Health. You decide whether to use its number.
+
+**How much of something may I still eat?** Tap "What fits into today?" and type the food.
+
+**Voice does not work.** Allow the microphone and speech recognition for Usual Plate in the iPhone's Settings. Some languages need Apple's servers and a connection; the app asks before using them.
+
+**Steps or weight from Apple Health are missing.** Switch Apple Health on in the app's settings, then check the Health app: your picture, Apps, Usual Plate.
+
+**The widget is empty.** Open the app once. It shows today only, so it starts from zero after midnight.
+
+**I changed my phone.** Restore your iPhone backup, or use Apple's direct transfer. The diary is not stored on any server.
+
+**Pro is missing after a reinstall.** Settings, "Restore purchase", with the same Apple account.
+
+**Cancel a subscription or the free week.** Settings, "Manage subscription", or your Apple account settings. During the free week cancel at least 24 hours before it ends and you pay nothing.
+
+**Contact:** open an issue on this page's repository. Please do not include health details.
+
+Usual Plate is not medical advice.
