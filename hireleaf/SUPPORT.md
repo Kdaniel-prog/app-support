@@ -7,6 +7,15 @@ Pro stays on until the end of the paid period.
 
 **How do I get a refund?** Apple decides on refunds: https://reportaproblem.apple.com
 
+**My old CV was read wrong.** Fields marked "Not sure about this" deserve a look first. Text that fitted nowhere is listed at the end of
+the check screen. PDF and Word files are read best. Scans, tables and pages with several columns can go wrong.
+
+**It does not read my file.** It reads PDF, Word (.docx), RTF, text and pictures. Save an old .doc file or a Pages file as PDF. Remove a password first.
+
+**It does not hear me.** Allow the microphone and speech recognition: iPhone Settings, Apps, Hireleaf. Every answer can also be typed.
+
+**Why does it ask about Apple's servers?** Your iPhone cannot recognise that language by itself. Without your consent nothing is sent.
+
 **A sentence is missing from the PDF.** It has an empty blank. Tap it in the job and fill in the number or name.
 
 **My photo is not printed.** On CVs for the UK and the US the photo and birth date are left out. Choose another country in the preview.
