@@ -20,6 +20,15 @@ on the iPhone's own keyboard; it listens in the language of the keyboard, which 
 
 **Why does it ask about Apple's servers?** Your iPhone cannot recognise that language by itself, or does it less well. Without your consent nothing is sent.
 
+**How do I get a text written?** Open a CV, then "Write it for me". Give a few words: your job, your years, what you are good at, when you can work.
+It is only a suggestion. Change it, ask for another one, or leave it. It says only what you or your CV said; words it could not use are listed below it.
+"Change the wording" makes a text that is there shorter, more confident or simpler. After taking a suggestion, "Undo the change" brings the old one back.
+
+**Why does another iPhone write differently?** With iOS 26 and Apple Intelligence, Apple's model on the iPhone writes, for the languages it knows.
+Everywhere else, and in Hungarian at the time of writing, sentences and rules inside the app do. Then only changes that work well are offered.
+
+**How many texts are free?** Five taken over. Looking at suggestions is free. Pro has no limit.
+
 **A sentence is missing from the PDF.** It has an empty blank. Tap it in the job and fill in the number or name.
 
 **No company icon is found.** Many websites offer none that is large enough to print, or refuse the request. The CV then stays without one. You can
