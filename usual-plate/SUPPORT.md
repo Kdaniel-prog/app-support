@@ -14,9 +14,19 @@
 
 **The number looks wrong.** Every value is an estimate; an open meal shows the likely range. Weighing the food once (tap the grams, "Type the weight") makes it much closer.
 
+**Make a meal plan.** Open "Plan", set your wishes (diet, allergies, dislikes, meals a day, time to cook) and tap "Plan today". "Swap" brings another dish that keeps the day right, "I ate this" puts the meal into the diary. A week and the shopping list are part of Pro.
+
+**Is the plan safe with my allergy?** It leaves out every food that contains the allergen or often does. It cannot know the package you buy, so read every label. With a strong allergy, show the plan to a doctor or a dietitian. It is not made for illness, pregnancy or a prescribed diet.
+
+**The plan has less protein than my goal.** Many wishes together leave few foods rich in protein. Take one wish out or allow more time to cook.
+
+**Drinks.** Tap "Drinks" in the diary. The plus logs the size of the last time, the row opens sizes, milk and sugar. Everything without alcohol counts towards your water; alcohol does not, but its calories count.
+
+**Movement: what is added to my day?** Only what goes beyond the activity level you chose. An entry that Apple Health also has as a workout or as steps counts once. Under "Movement" you see how much was added; you can switch the adding off in Settings, "Goals".
+
 **Where does my daily number come from?** From your age, height, weight, movement, goal and pace. Settings, "How the numbers are made" shows every formula with its source. The number stops at safe limits, so a fast pace may change nothing more.
 
-**The weekly check does not appear.** It is under Trends. It needs 10 fully logged days and 5 weights within three weeks, and it rests when you set your own calorie goal or add movement from Apple Health. You decide whether to use its number.
+**The weekly check does not appear.** It is under Trends. It needs 10 fully logged days and 5 weights within three weeks, and it rests when you set your own calorie goal. You decide whether to use its number.
 
 **How much of something may I still eat?** Tap "What fits into today?" and type the food.
 
