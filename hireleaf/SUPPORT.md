@@ -10,6 +10,16 @@ Pro stays on until the end of the paid period.
 **My old CV was read wrong.** Fields marked "Not sure about this" deserve a look first. Text that fitted nowhere is listed at the end of
 the check screen. PDF and Word files are read best. Scans, tables and pages with several columns can go wrong.
 
+**How do I bring in my LinkedIn profile?** You need a computer once; LinkedIn's iPhone app does not offer it. Open your own profile on linkedin.com,
+then "More" or "Resources" and "Save to PDF", or ask for the copy of your data in LinkedIn's settings and download the ZIP. Send the file to your iPhone
+and open it with "From your LinkedIn profile", or share it to Hireleaf. You check everything before it goes on your CV. Hireleaf never signs in to
+LinkedIn and is not affiliated with it. The data file holds more skills than the PDF.
+
+**How do I keep my CV and still fit it to a job?** Paste the ad under "Fit to a job ad". Every change has an "Undo". With Pro the changes go to a
+version of their own, and your CV stays as it is.
+
+**How do I delete the words it remembered?** Settings in Hireleaf, "Forget my own suggestions".
+
 **It does not read my file.** It reads PDF, Word (.docx), RTF, text and pictures. Save an old .doc file or a Pages file as PDF. Remove a password first.
 
 **It writes down the wrong words.** Look at "Listening in" above the microphone and choose the language you speak. It may differ from the language
