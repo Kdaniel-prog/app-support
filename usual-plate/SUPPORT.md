@@ -32,6 +32,8 @@
 
 **The weekly check does not appear.** It is under Trends. It needs 10 fully logged days and 5 weights within three weeks, and it rests when you set your own calorie goal. You decide whether to use its number.
 
+**I typed a wrong weight.** Trends, "Weight", "All weights": the three dots beside an entry correct or delete it, a swipe deletes it too. Your daily number then follows the latest weight that is left. If Usual Plate had written the weight into Apple Health, it is changed there as well.
+
 **How much of something may I still eat?** Tap "What fits into" today and type the food.
 
 **Voice does not work.** Allow the microphone and speech recognition for Usual Plate in the iPhone's Settings. Some languages need Apple's servers and a connection; the app asks before using them.
