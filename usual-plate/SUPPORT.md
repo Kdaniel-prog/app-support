@@ -1,6 +1,6 @@
 # Usual Plate: help
 
-**Log with one sentence.** Tap "Say or type" and write or say the foods and how much: "200 g rice, chicken and a small apple". Check the list, then log it. If a food says "Nearest to", tap the grams to see other foods.
+**Log with one sentence.** Tap "Search" or "Voice" and write or say the foods and how much: "200 g rice, chicken and a small apple". Check the list, then log it. If a food says "Nearest to", tap the grams to see other foods.
 
 **The app suggested the wrong food for a photo.** Tap "Something else" and search for it. Once you log the meal, the app remembers that plate.
 
@@ -8,9 +8,9 @@
 
 **Dark or light.** Settings, Appearance: same as the iPhone, light or dark. The widgets follow the iPhone.
 
-**A barcode is not found.** The app has about 400,000 packages and asks Open Food Facts, which volunteers fill, for the others. Photograph the nutrition table or type the numbers once; the next scan of that package finds your entry.
+**A barcode is not found.** The app has about 890,000 packages and asks Open Food Facts, which volunteers fill, for the others. Photograph the nutrition table or type the numbers once; the next scan of that package finds your entry.
 
-**The numbers of a package are wrong.** Compare them with the package. You can add your own version under "New food from a package". Mistakes in Open Food Facts can be corrected by anyone on its website.
+**The numbers of a package are wrong.** Compare them with the package. You can add your own version under "From a package". Mistakes in Open Food Facts can be corrected by anyone on its website.
 
 **A food is missing.** Tap "Search online" under the results, try a simpler word, or use "Calories only". You can type in English, German, Hungarian, Spanish or French, whatever language the app has.
 
@@ -32,9 +32,17 @@
 
 **The weekly check does not appear.** It is under Trends. It needs 10 fully logged days and 5 weights within three weeks, and it rests when you set your own calorie goal. You decide whether to use its number.
 
-**How much of something may I still eat?** Tap "What fits into today?" and type the food.
+**How much of something may I still eat?** Tap "What fits into" today and type the food.
 
 **Voice does not work.** Allow the microphone and speech recognition for Usual Plate in the iPhone's Settings. Some languages need Apple's servers and a connection; the app asks before using them.
+
+**Connect Strava, Garmin or another sport app.** Settings, "Sport apps and watches". These apps save their workouts in Apple Health, and Usual Plate reads them there, with type, time, distance and calories. The page shows for each app where its switch is. An Apple Watch needs nothing. Samsung Health does not write into Apple Health, so it cannot be connected.
+
+**A workout appears twice, or with strange calories.** Two apps that recorded the same workout are shown as one and count once. If an app saved no calories, the energy your watch measured in that time is used; without a watch the app estimates them and says "estimate".
+
+**A workout is missing.** Look into the Health app, Browse, Activity, Workouts. If it is not there, the other app has not written it; often only workouts from after switching it on are written. An iPhone that is locked cannot be read, so open Usual Plate once.
+
+**Do burned calories raise what I may eat?** Only if you want: the switch is under Movement and in "Goals". Only what goes beyond your activity level is added.
 
 **Steps or weight from Apple Health are missing.** Switch Apple Health on in the app's settings, then check the Health app: your picture, Apps, Usual Plate.
 

@@ -11,8 +11,9 @@ import gzip, html, math, os, re, sqlite3, struct, sys, unicodedata
 SOURCE, TARGET = sys.argv[1], sys.argv[2]
 COUNTRIES = {"en:hungary": "hu", "en:germany": "de", "en:austria": "at", "en:spain": "es", "en:france": "fr", "en:united-kingdom": "gb", "en:united-states": "us"}
 BIT = {c: 1 << i for i, c in enumerate(COUNTRIES.values())}
-# From how many scans on a product is taken. All good Hungarian ones; elsewhere the file must not grow past about 40 MB.
-SCANS = {"hu": 0, "at": 1, "de": 2, "es": 1, "gb": 1, "us": 2, "fr": 3}
+EXPORTED = "2026-12-31"         # the day data/fetch_products.py ran
+# From how many scans on a product is taken. All good Hungarian ones; elsewhere whatever somebody has scanned once. The file is about 85 MB, half of that in the download of the app.
+SCANS = {"hu": 0, "at": 1, "de": 1, "es": 1, "gb": 1, "us": 1, "fr": 1}
 NOT_FOOD = re.compile(r"en:(pet-food|non-food|cosmetic|open-beauty|baby-milks|infant-formulas|dog-food|cat-food)")
 POWDERS = {"en:dehydrated-beverages", "en:instant-beverages", "en:beverage-preparations", "en:coffees", "en:teas", "en:cocoa-and-chocolate-powders"}
 LIGHT = re.compile(r"en:(waters|beverages|sweeteners|salts|spices|vinegars|teas|coffees|chewing-gum|condiments|broths)")
@@ -123,7 +124,7 @@ def main():
             db.execute("INSERT INTO search(rowid, text) VALUES(?,?)", (i, " ".join(dict.fromkeys(fold(name) + fold(brand) + ["xx" + c for c, bit in BIT.items() if mask & bit]))))
     db.executemany("INSERT INTO brands VALUES(?,?)", [(i, b) for b, i in brands.items()])
     db.executemany("INSERT INTO codes VALUES(?,?)", ((c, i + 1) for c, i in sorted(codes.items())))
-    db.executemany("INSERT INTO about VALUES(?,?)", [("source", "Open Food Facts, https://openfoodfacts.org"), ("licence", "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/"), ("exported", "2026-12-27")])
+    db.executemany("INSERT INTO about VALUES(?,?)", [("source", "Open Food Facts, https://openfoodfacts.org"), ("licence", "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/"), ("exported", EXPORTED)])
     db.execute("INSERT INTO search(search) VALUES('optimize')"); db.commit(); db.execute("VACUUM"); db.close()
     sold = {c: sum(1 for p in products if p[4] & bit and p[5]) for c, bit in BIT.items()}
     print(len(kept), "kept;", len(products), "products,", joined, "joined,", hidden, "only by barcode,", len(codes), "barcodes;", sold, os.path.getsize(TARGET) // 1_000_000, "MB\nleft out:", why)
