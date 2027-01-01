@@ -8,12 +8,7 @@ Pro stays on until the end of the paid period.
 **How do I get a refund?** Apple decides on refunds: https://reportaproblem.apple.com
 
 **My old CV was read wrong.** Fields marked "Not sure about this" deserve a look first. Text that fitted nowhere is listed at the end of
-the check screen. PDF and Word files are read best. Scans, tables and pages with several columns can go wrong.
-
-**How do I bring in my LinkedIn profile?** You need a computer once; LinkedIn's iPhone app does not offer it. Open your own profile on linkedin.com,
-then "More" or "Resources" and "Save to PDF", or ask for the copy of your data in LinkedIn's settings and download the ZIP. Send the file to your iPhone
-and open it with "From your LinkedIn profile", or share it to Hireleaf. You check everything before it goes on your CV. Hireleaf never signs in to
-LinkedIn and is not affiliated with it. The data file holds more skills than the PDF.
+"Look over and continue". PDF and Word files are read best. Scans, tables and pages with several columns can go wrong.
 
 **How do I keep my CV and still fit it to a job?** Paste the ad under "Fit to a job ad". Every change has an "Undo". With Pro the changes go to a
 version of their own, and your CV stays as it is.
@@ -30,7 +25,14 @@ on the iPhone's own keyboard; it listens in the language of the keyboard, which 
 
 **Why does it ask about Apple's servers?** Your iPhone cannot recognise that language by itself, or does it less well. Without your consent nothing is sent.
 
-**How do I get a text written?** Open a CV, then "Write it for me". Give a few words: your job, your years, what you are good at, when you can work.
+**How do I change something?** Tap that part of the page, or choose it under "Content". Template, colour, text size and photo have their own buttons below the page.
+
+**A colour behind my photo.** Open "Photo" and choose a background. Your iPhone cuts out the person; the original stays, and "Original" brings it back. If it
+finds no person, the photo stays as it is. Shapes are offered only where the template can print them.
+
+**Can I try a Pro template?** Yes, with your own CV. Only sending it needs Pro, and the same screen offers to send it free with a free template.
+
+**How do I get a text written?** Open a CV, tap the part, then "Write it for me". Give a few words: your job, your years, what you are good at, when you can work.
 It is only a suggestion. Change it, ask for another one, or leave it. It says only what you or your CV said; words it could not use are listed below it.
 "Change the wording" makes a text that is there shorter, more confident or simpler. After taking a suggestion, "Undo the change" brings the old one back.
 
@@ -44,7 +46,8 @@ Everywhere else, and in Hungarian at the time of writing, sentences and rules in
 **No company icon is found.** Many websites offer none that is large enough to print, or refuse the request. The CV then stays without one. You can
 choose a picture of your own. Only some templates print icons; the line below the switch names them. Company marks belong to their owners.
 
-**My photo is not printed.** On CVs for the UK and the US the photo and birth date are left out. Choose another country in the preview.
+**My photo is not printed.** Open the CV, tap "Photo" and switch on "Photo on the CV". It is printed in every country. Many employers in the UK and
+the US expect no photo, so you can switch it off there. The birth date is left out on CVs for these two countries.
 
 **Can I move my CVs to a new iPhone?** Yes, with the iPhone's own backup or transfer.
 
