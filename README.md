@@ -9,5 +9,6 @@ Privacy policies and help pages of our iPhone apps.
 - Jollyring: [help](jollyring/SUPPORT.md), [privacy](jollyring/PRIVACY.md)
 - Silverline Camera: [help](silverline/SUPPORT.md), [privacy](silverline/PRIVACY.md)
 - Purr & Pulley: [help](purr-and-pulley/SUPPORT.md), [privacy](purr-and-pulley/PRIVACY.md)
+- Honeyfall: [help](honeyfall/SUPPORT.md), [privacy](honeyfall/PRIVACY.md)
 
 Questions: open an [issue](https://github.com/Kdaniel-prog/app-support/issues). Issues are public, so please leave out personal details.
