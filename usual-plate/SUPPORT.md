@@ -8,6 +8,12 @@
 
 **Dark or light.** Settings, Appearance: same as the iPhone, light or dark. The widgets follow the iPhone.
 
+**A food on my photo has no label.** The app puts a label only where it is sure of the place. The food is in the list below the picture, where you can change or remove it.
+
+**What do the columns under Trends mean?** One column is one day. The pale part is what the day allowed, the blue part what you ate, and the amber part on top is what went over. Tap a day for its numbers.
+
+**Where are the questions for my daily number?** Under the ring of the diary: "Set your daily number". Later you find it in Settings, "Daily estimate".
+
 **A barcode is not found.** The app has about 890,000 packages and asks Open Food Facts, which volunteers fill, for the others. Photograph the nutrition table or type the numbers once; the next scan of that package finds your entry.
 
 **The numbers of a package are wrong.** Compare them with the package. You can add your own version under "From a package". Mistakes in Open Food Facts can be corrected by anyone on its website.
@@ -16,7 +22,7 @@
 
 **The online search says to wait.** Open Food Facts allows only a few searches a minute. The foods in the app are there without it.
 
-**The number looks wrong.** Every value is an estimate; an open meal shows the likely range. Weighing the food once (tap the grams, "Type the weight") makes it much closer.
+**The number looks wrong.** Every value is an estimate; tap the ring to see the likely range of the day. Weighing the food once (tap the grams, "Type the weight") makes it much closer.
 
 **Make a meal plan.** Open "Plan", set your wishes (diet, allergies, dislikes, meals a day, time to cook) and tap "Plan today". "Swap" brings another dish that keeps the day right, "I ate this" puts the meal into the diary. A week and the shopping list are part of Pro.
 
@@ -32,9 +38,9 @@
 
 **The weekly check does not appear.** It is under Trends. It needs 10 fully logged days and 5 weights within three weeks, and it rests when you set your own calorie goal. You decide whether to use its number.
 
-**I typed a wrong weight.** Trends, "Weight", "All weights": the three dots beside an entry correct or delete it, a swipe deletes it too. Your daily number then follows the latest weight that is left. If Usual Plate had written the weight into Apple Health, it is changed there as well.
+**I typed a wrong weight.** Trends, "Entries" beside your weight: the three dots beside an entry correct or delete it, a swipe deletes it too. Your daily number then follows the latest weight that is left. If Usual Plate had written the weight into Apple Health, it is changed there as well.
 
-**How much of something may I still eat?** Tap "What fits into" today and type the food.
+**How much of something may I still eat?** Tap "Search", then "Fits" and "How much of it fits?", and type the food.
 
 **Voice does not work.** Allow the microphone and speech recognition for Usual Plate in the iPhone's Settings. Some languages need Apple's servers and a connection; the app asks before using them.
 
